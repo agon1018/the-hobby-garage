@@ -68,7 +68,7 @@ export const ledgerBooks: LedgerBook[] = [
               -8085,
               -5722,
               -6977,
-              null
+              -9008
             ]
           },
           {
@@ -87,7 +87,7 @@ export const ledgerBooks: LedgerBook[] = [
               -3300,
               -3300,
               -3300,
-              null
+              -3300
             ]
           },
           {
@@ -106,7 +106,7 @@ export const ledgerBooks: LedgerBook[] = [
               -4785,
               -2422,
               -3677,
-              null
+              -5708
             ]
           },
           {
@@ -125,7 +125,7 @@ export const ledgerBooks: LedgerBook[] = [
               -2834,
               -1109,
               -2573,
-              null
+              -1528
             ]
           },
           {
@@ -144,7 +144,7 @@ export const ledgerBooks: LedgerBook[] = [
               -1951,
               -1313,
               -1104,
-              null
+              -4180
             ]
           },
           {
@@ -182,7 +182,7 @@ export const ledgerBooks: LedgerBook[] = [
               null,
               null,
               0,
-              null
+              0
             ]
           },
           {
@@ -258,7 +258,7 @@ export const ledgerBooks: LedgerBook[] = [
               40658,
               null,
               11482,
-              null
+              5610
             ]
           },
           {
@@ -277,7 +277,7 @@ export const ledgerBooks: LedgerBook[] = [
               13167,
               null,
               11482,
-              null
+              5610
             ]
           },
           {
@@ -296,7 +296,7 @@ export const ledgerBooks: LedgerBook[] = [
               13167,
               null,
               11482,
-              null
+              2697
             ]
           },
           {
@@ -315,7 +315,7 @@ export const ledgerBooks: LedgerBook[] = [
               null,
               null,
               null,
-              null
+              2913
             ]
           },
           {
@@ -353,7 +353,7 @@ export const ledgerBooks: LedgerBook[] = [
               27491,
               null,
               0,
-              null
+              0
             ]
           },
           {
@@ -429,7 +429,7 @@ export const ledgerBooks: LedgerBook[] = [
               32573,
               -5722,
               4505,
-              null
+              -3398
             ]
           },
           {
@@ -467,7 +467,7 @@ export const ledgerBooks: LedgerBook[] = [
               null,
               null,
               0,
-              null
+              0
             ]
           },
           {
@@ -486,7 +486,7 @@ export const ledgerBooks: LedgerBook[] = [
               55776,
               50054,
               54559,
-              55776
+              51161
             ]
           },
           {
@@ -8214,7 +8214,7 @@ export const ledgerBooks: LedgerBook[] = [
               null,
               null,
               -142518,
-              null
+              -4500
             ]
           },
           {
@@ -8252,7 +8252,7 @@ export const ledgerBooks: LedgerBook[] = [
               null,
               null,
               0,
-              null
+              0
             ]
           },
           {
@@ -8290,7 +8290,7 @@ export const ledgerBooks: LedgerBook[] = [
               null,
               null,
               -142518,
-              null
+              -4500
             ]
           },
           {
@@ -8309,7 +8309,7 @@ export const ledgerBooks: LedgerBook[] = [
               null,
               null,
               -142518,
-              null
+              -4500
             ]
           },
           {
@@ -8328,7 +8328,7 @@ export const ledgerBooks: LedgerBook[] = [
               null,
               null,
               0,
-              null
+              0
             ]
           },
           {
@@ -8347,7 +8347,7 @@ export const ledgerBooks: LedgerBook[] = [
               null,
               null,
               0,
-              null
+              0
             ]
           },
           {
@@ -8385,7 +8385,7 @@ export const ledgerBooks: LedgerBook[] = [
               null,
               null,
               0,
-              null
+              0
             ]
           },
           {
@@ -8423,7 +8423,7 @@ export const ledgerBooks: LedgerBook[] = [
               null,
               null,
               -142518,
-              null
+              -4500
             ]
           },
           {
@@ -8461,7 +8461,7 @@ export const ledgerBooks: LedgerBook[] = [
               null,
               null,
               150000,
-              null
+              0
             ]
           },
           {
@@ -8480,7 +8480,7 @@ export const ledgerBooks: LedgerBook[] = [
               null,
               null,
               7482,
-              null
+              2982
             ]
           },
           {
@@ -8499,7 +8499,7 @@ export const ledgerBooks: LedgerBook[] = [
               null,
               null,
               -50000,
-              null
+              -50000
             ]
           }
         ],
